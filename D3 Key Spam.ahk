@@ -49,9 +49,6 @@ return
 toggle := false ; Loop control variable
 D3_KeySpam:
 GuiControlGet, g1_keys
-if (StrLen(g1_keys) = 0)
-	return
-
 toggle := !toggle
 if (toggle) {
 	SetTimer, group1keys, 150
@@ -59,7 +56,7 @@ if (toggle) {
 } else {
 	SetTimer, group1keys, Off
 }
-g1_keys =
+
 return
 
 group1keys:
